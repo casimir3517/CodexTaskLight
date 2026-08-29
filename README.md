@@ -47,12 +47,13 @@ runtime. It does not require Python, .NET, Node.js, or a separate installer.
 
 ## Download and quick start
 
-1. Open the repository's **Releases** page.
+1. Open the repository's [**Releases** page](https://github.com/casimir3517/CodexTaskLight/releases).
 2. Download one of these assets:
+   - `CodexTaskLight.exe` — the standalone executable without an archive.
    - `CodexTaskLight-win11-x64-single-file.zip` — one executable.
    - `CodexTaskLight-win-x64-portable.zip` — executable plus documentation.
-3. Extract the archive to a writable folder.
-4. Run `CodexTaskLight.exe`.
+3. If you downloaded a ZIP archive, extract it to a writable folder.
+4. Run `CodexTaskLight.exe` from a writable folder.
 5. Wait until the header says that Codex session monitoring is ready.
 6. Start or continue a Codex task, then choose **Save and apply** in the settings window.
 
