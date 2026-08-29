@@ -1,0 +1,14 @@
+/.vs/
+/build/
+/qa/
+/release/*.pdb
+/release/*.ilk
+/release/*.exe
+/release/*.zip
+/release/*.ini
+/release/README.md
+/release/README.zh-CN.md
+/release/SHA256SUMS.txt
+/release/使用说明.md
+/release/CodexTaskLight.status.json
+*.user

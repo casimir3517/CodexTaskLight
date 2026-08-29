@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to Codex Task Light.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow problem
+      description: What is difficult today, and who does it affect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the desired behavior rather than implementation details.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Privacy, performance, or portability considerations
+      description: Note any relevant tradeoffs or alternatives.
